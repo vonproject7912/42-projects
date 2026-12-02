@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 10:23:00 by vonpr             #+#    #+#             */
-/*   Updated: 2026/11/27 13:44:54 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/02 19:40:39 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,8 +22,8 @@ class Fixed {
     public:
         Fixed();
         ~Fixed();
-        Fixed(const Fixed &to_copy);
-        Fixed &operator=(const Fixed &other);
+        Fixed(const Fixed &to_assign);
+        Fixed &operator=(const Fixed &to_assign);
         int getRawBits() const;
         void setRawBits(int const raw);
 };

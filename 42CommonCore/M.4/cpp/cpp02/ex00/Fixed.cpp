@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 10:24:38 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/03 19:06:51 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/03 20:13:23 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,20 +14,21 @@
 
 Fixed::Fixed()
 {
-    _actualInteger = 0; // init asked
     std::cout << "Default constructor called" << std::endl;
+    _actualInteger = 0; // init asked to be set to 0
 }
 
 Fixed::Fixed(const Fixed &to_assign)
 {
-    this->_actualInteger = to_assign._actualInteger; // "Fixed a(b) / Fixed a = b"
+    // "Fixed a(b) / Fixed a = b"
     std::cout << "Copy constructor called" << std::endl;
+    this->_actualInteger = to_assign._actualInteger;
     // no need to return a anything
 }
 
 Fixed &Fixed::operator=(const Fixed &to_assign)
 {
-    // "Fixed a, Fixed b" + "a = b"
+    // "Fixed a; Fixed b;" + "a = b"
     std::cout << "Copy assignment operator called" << std::endl;
     // "this" contains the address of the current object
     if (this != &to_assign) // comparing both address
@@ -48,6 +49,6 @@ int Fixed::getRawBits() const
 
 void Fixed::setRawBits(int const raw)
 {
-    this->_actualInteger = raw; // set function
     std::cout << "setRawBits member function called" << std::endl;
+    this->_actualInteger = raw; // set function
 }

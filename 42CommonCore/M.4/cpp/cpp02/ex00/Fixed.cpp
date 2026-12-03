@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 10:24:38 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/03 16:53:31 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/03 19:06:51 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,18 +14,13 @@
 
 Fixed::Fixed()
 {
-    _binary = 0; // init asked
+    _actualInteger = 0; // init asked
     std::cout << "Default constructor called" << std::endl;
-}
-
-Fixed::~Fixed()
-{
-    std::cout << "Destructor called" << std::endl;
 }
 
 Fixed::Fixed(const Fixed &to_assign)
 {
-    this->_binary = to_assign._binary; // "Fixed a(b) / Fixed a = b"
+    this->_actualInteger = to_assign._actualInteger; // "Fixed a(b) / Fixed a = b"
     std::cout << "Copy constructor called" << std::endl;
     // no need to return a anything
 }
@@ -36,18 +31,23 @@ Fixed &Fixed::operator=(const Fixed &to_assign)
     std::cout << "Copy assignment operator called" << std::endl;
     // "this" contains the address of the current object
     if (this != &to_assign) // comparing both address
-        this->_binary = to_assign.getRawBits();
+        this->_actualInteger = to_assign.getRawBits();
     return (*this); // return the object for a second operation
+}
+
+Fixed::~Fixed()
+{
+    std::cout << "Destructor called" << std::endl;
 }
 
 int Fixed::getRawBits() const
 {
     std::cout << "getRawBits member function called" << std::endl;
-    return (this->_binary); // get function
+    return (this->_actualInteger); // get function
 }
 
 void Fixed::setRawBits(int const raw)
 {
-    this->_binary = raw; // set function
+    this->_actualInteger = raw; // set function
     std::cout << "setRawBits member function called" << std::endl;
 }

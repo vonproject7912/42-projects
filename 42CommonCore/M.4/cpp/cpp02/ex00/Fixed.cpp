@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 10:24:38 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/03 20:17:01 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/03 20:24:52 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,7 @@ Fixed::Fixed(const Fixed &to_assign)
 {
     // "Fixed a(b) / Fixed a = b"
     std::cout << "Copy constructor called" << std::endl;
-    this->_actualInteger = to_assign._actualInteger;
+    *this = to_assign; // calls operator
     // no need to return a anything
 }
 

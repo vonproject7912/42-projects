@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 11:08:04 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/03 20:42:35 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/04 15:42:56 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -44,12 +44,6 @@ Fixed &Fixed::operator=(const Fixed &to_assign)
     return (*this);
 }
 
-std::ostream &operator<<(std::ostream &stream, const Fixed &to_stream)
-{
-    stream << to_stream.toFloat();
-    return (stream);
-}
-
 int Fixed::getRawBits() const
 {
     std::cout << "getRawBits member function called" << std::endl;
@@ -62,11 +56,6 @@ void Fixed::setRawBits(int const given)
     this->_actualInteger = given;
 }
 
-Fixed::~Fixed()
-{
-    std::cout << "Destructor called" << std::endl;
-}
-
 int Fixed::toInt() const
 {
     return (_actualInteger >> fractionBit);
@@ -76,4 +65,15 @@ float Fixed::toFloat() const
 {
     // Do on the 1 because ">>" only work on integers
     return ((float)_actualInteger / (1 << fractionBit));
+}
+
+std::ostream &operator<<(std::ostream &stream, const Fixed &to_stream)
+{
+    stream << to_stream.toFloat();
+    return (stream);
+}
+
+Fixed::~Fixed()
+{
+    std::cout << "Destructor called" << std::endl;
 }

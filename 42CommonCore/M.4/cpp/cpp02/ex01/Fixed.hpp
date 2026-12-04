@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 11:02:13 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/04 17:24:59 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/04 17:26:55 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -46,5 +46,7 @@ class Fixed {
 
 std::ostream &operator<<(std::ostream &stream, const Fixed &to_stream);
 // Called outside the Fixed since otherwise it would use "this" as parameter
+// the left operand is a std::ostream, 
+// whereas a member function's left operand is always a Fixed
 
 #endif

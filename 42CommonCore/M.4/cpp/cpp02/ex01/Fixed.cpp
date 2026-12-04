@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 11:08:04 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/04 15:42:56 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/04 16:28:19 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -56,11 +56,13 @@ void Fixed::setRawBits(int const given)
     this->_actualInteger = given;
 }
 
+// From fixed point to int + losing fractional part
 int Fixed::toInt() const
 {
     return (_actualInteger >> fractionBit);
 }
 
+// from Fixed point value to float
 float Fixed::toFloat() const
 {
     // Do on the 1 because ">>" only work on integers

@@ -6,14 +6,14 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 11:02:13 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/04 15:31:12 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/04 17:24:59 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef FIXED_HPP
 #define FIXED_HPP
 
-#include <math.h>
+#include <cmath>
 #include <iostream>
 
 class Fixed {

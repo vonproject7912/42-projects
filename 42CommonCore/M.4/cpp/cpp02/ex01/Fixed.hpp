@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 11:02:13 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/03 20:35:17 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/04 15:31:12 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,6 @@
 #define FIXED_HPP
 
 #include <math.h>
-#include <string>
 #include <iostream>
 
 class Fixed {
@@ -26,17 +25,23 @@ class Fixed {
         Fixed(); // default
         Fixed(const int given);
         Fixed(const float given);
+
     // Copy constructor
         Fixed(const Fixed &to_assign);
+
     // Copy assignement operator
-        Fixed &operator=(const Fixed &to_assign);
-        ~Fixed(); // Destructor
+        Fixed   &operator=(const Fixed &to_assign);
+
     // Getters and Setters
-        int getRawBits() const;
-        void setRawBits(int const given);
+        int     getRawBits() const;
+        void    setRawBits(int const given);
+
     // Converters 
-        int toInt() const;
-        float toFloat() const;
+        int     toInt() const;
+        float   toFloat() const;
+
+    // Destructor
+        ~Fixed();
 };
 
 std::ostream &operator<<(std::ostream &stream, const Fixed &to_stream);

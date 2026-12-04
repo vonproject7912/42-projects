@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 10:24:38 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/03 20:24:52 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/04 15:37:33 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,11 +36,6 @@ Fixed &Fixed::operator=(const Fixed &to_assign)
     return (*this); // return the object for a second operation
 }
 
-Fixed::~Fixed()
-{
-    std::cout << "Destructor called" << std::endl;
-}
-
 int Fixed::getRawBits() const
 {
     std::cout << "getRawBits member function called" << std::endl;
@@ -51,4 +46,9 @@ void Fixed::setRawBits(int const raw)
 {
     std::cout << "setRawBits member function called" << std::endl;
     this->_actualInteger = raw; // set function
+}
+
+Fixed::~Fixed()
+{
+    std::cout << "Destructor called" << std::endl;
 }

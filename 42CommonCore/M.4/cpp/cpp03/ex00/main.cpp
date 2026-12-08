@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 17:42:12 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/08 17:53:52 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/08 18:19:49 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@ int main()
     Blade.attack("defeated");
     Blade.takeDamage(4);
     Blade.beRepaired(2);
-    std::cout << "\n" << "No energy tests: " << std::endl;
+    std::cout << "\n" << "O hit points case: " << std::endl;
     Blade.takeDamage(8);
     Blade.attack("random");
     Blade.beRepaired(2);

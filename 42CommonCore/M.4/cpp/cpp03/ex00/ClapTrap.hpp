@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 17:42:37 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/08 17:52:18 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/08 18:18:34 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,7 +29,7 @@ class ClapTrap {
         ClapTrap(const std::string &name);
     // Copy constructor
         ClapTrap(const ClapTrap &to_assign);
-    // Copy assignement operator
+    // Copy assignment operator
         ClapTrap   &operator=(const ClapTrap &to_assign);
     // Exercises functions
         void attack(const std::string& target);

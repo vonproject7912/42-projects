@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 17:46:22 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/08 17:26:37 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/08 18:18:57 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -69,7 +69,7 @@ void ClapTrap::takeDamage(unsigned int amount)
     // if the damage are higher than the health
     if (amount >= _hitPoints)
         _hitPoints = 0;
-    // otherwise deduct the amout of damage 
+    // otherwise deduct the amount of damage 
     else
         _hitPoints -= amount;
     std::cout << "ClapTrap " << _name << " takes " << amount << " points of damage." << std::endl;

@@ -6,11 +6,11 @@
 #    By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/07 17:40:18 by vonpr             #+#    #+#              #
-#    Updated: 2026/12/07 17:41:13 by vonpr            ###   ########.fr        #
+#    Updated: 2026/12/08 17:34:34 by vonpr            ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
-NAME     = Aaaaand... OPEN!
+NAME     = Aaaaand
 CXX      = c++
 CXXFLAGS = -Wall -Wextra -Werror -std=c++98
 

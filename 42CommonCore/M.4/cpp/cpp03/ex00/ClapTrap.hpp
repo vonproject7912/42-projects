@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 17:42:37 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/07 20:31:10 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/08 17:52:18 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,9 +19,9 @@
 class ClapTrap {
     private:
         std::string _name;
-        unsigned int _hitPoints;
-        unsigned int _energyPoints;
-        unsigned int _attackDamage;
+        unsigned int _hitPoints; // Health
+        unsigned int _energyPoints; // Stamina
+        unsigned int _attackDamage; // Degats
 
     public:
     // Constructor

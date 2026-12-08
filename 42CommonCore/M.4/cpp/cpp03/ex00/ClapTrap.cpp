@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 17:46:22 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/08 16:53:49 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/08 17:26:37 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -89,7 +89,9 @@ void ClapTrap::beRepaired(unsigned int amount)
     }
     _energyPoints -= 1;
     // to not go over 10 of health
-    if (_hitPoints < 10)
+    if (_hitPoints + amount > 10)
+        _hitPoints = 10;
+    else    
         _hitPoints += amount;
     std::cout << "ClapTrap " << _name << " gets " << amount << " points of healing." << std::endl;
 }

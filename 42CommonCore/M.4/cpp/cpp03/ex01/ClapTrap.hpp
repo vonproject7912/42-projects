@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 17:42:37 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/08 18:18:34 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/09 13:56:40 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,7 @@ class ClapTrap {
         unsigned int _hitPoints; // Health
         unsigned int _energyPoints; // Stamina
         unsigned int _attackDamage; // Degats
-
+        
     public:
     // Constructor
         ClapTrap();

@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 17:46:22 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/08 18:18:57 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/09 14:22:41 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -61,9 +61,14 @@ void ClapTrap::attack(const std::string& target)
 
 void ClapTrap::takeDamage(unsigned int amount)
 {
+    if (!_hitPoints)
+    {
+        std::cout << "ClapTrap " << _name << " has already fallen: no hit points left." << std::endl;
+        return ;
+    }
     if (amount == 0)
     {
-        std::cout << "No damage has been done to ClapTrap " << _name << std::endl;
+        std::cout << "No damage has been done to ClapTrap " << _name << "." << std::endl;
         return ;
     }
     // if the damage are higher than the health
@@ -87,16 +92,12 @@ void ClapTrap::beRepaired(unsigned int amount)
         std::cout << "ClapTrap " << _name << " can't repair itself: no energy points left." << std::endl;
         return ;
     }
-    _energyPoints -= 1;
-    // to not go over 10 of health
-    if (_hitPoints + amount > 10)
-        _hitPoints = 10;
-    else    
-        _hitPoints += amount;
+    _energyPoints -= 1;    
+    _hitPoints += amount;
     std::cout << "ClapTrap " << _name << " gets " << amount << " points of healing." << std::endl;
 }
 
 ClapTrap::~ClapTrap()
 {
-    std::cout << "Destructor has been called." << std::endl;
+    std::cout << "\n" << "For the ClapTrap " << _name << " destructor has been called." << std::endl;
 }

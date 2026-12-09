@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 17:42:37 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/09 13:56:40 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/09 14:16:04 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,12 +17,12 @@
 #include <iostream>
 
 class ClapTrap {
-    private:
+    protected:
         std::string _name;
         unsigned int _hitPoints; // Health
         unsigned int _energyPoints; // Stamina
         unsigned int _attackDamage; // Degats
-        
+
     public:
     // Constructor
         ClapTrap();
@@ -36,7 +36,7 @@ class ClapTrap {
         void takeDamage(unsigned int amount);
         void beRepaired(unsigned int amount);
     // Destructor
-        ~ClapTrap();
+       ~ClapTrap();
 };
 
 #endif

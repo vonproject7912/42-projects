@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 18:12:53 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/09 15:02:19 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/09 15:05:09 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,7 @@ ScavTrap::ScavTrap() : ClapTrap("nameless")
     std::cout << "Scavtrap: " << _name << " has been constructed." << std::endl;
 }
 
-ScavTrap::ScavTrap(std::string &name) : ClapTrap(name)
+ScavTrap::ScavTrap(std::string name) : ClapTrap(name)
 {
     _hitPoints = 100;
     _energyPoints = 50;

@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 17:46:22 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/09 14:22:41 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/09 14:43:38 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -43,7 +43,7 @@ ClapTrap   &ClapTrap::operator=(const ClapTrap &to_assign)
     return (*this);
 }
 
-void ClapTrap::attack(const std::string& target)
+void ClapTrap::attack(const std::string &target)
 {
     if (!_hitPoints)
     {

@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 17:42:12 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/08 18:19:49 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/09 14:25:13 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@ int main()
 {
     ClapTrap Blade("Malenia");
     std::cout << "\n" << "Random tests: " << std::endl;
-    Blade.attack("defeated");
+    Blade.attack("Defeated");
     Blade.takeDamage(4);
     Blade.beRepaired(2);
     std::cout << "\n" << "O hit points case: " << std::endl;

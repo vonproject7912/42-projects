@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 17:46:22 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/09 15:04:01 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/09 15:06:36 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@ ClapTrap::ClapTrap(): _name("no name"), _hitPoints(10), _energyPoints(10), _atta
     std::cout << "ClapTrap " << _name << " constructed." << std::endl;
 }
 
-ClapTrap::ClapTrap(const std::string name): _name(name), _hitPoints(10), _energyPoints(10), _attackDamage(0)
+ClapTrap::ClapTrap(const std::string &name): _name(name), _hitPoints(10), _energyPoints(10), _attackDamage(0)
 {
     std::cout << "ClapTrap " << _name << " constructed." << std::endl;
 }

@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 18:13:01 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/09 15:05:14 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/09 15:08:28 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,7 @@ class ScavTrap : public ClapTrap {
     public:
     // Constructors
         ScavTrap();
-        ScavTrap(std::string name);
+        ScavTrap(const std::string &name);
     // Copy constructor
         ScavTrap(const ScavTrap &to_assign);
     // Copy assignment operator

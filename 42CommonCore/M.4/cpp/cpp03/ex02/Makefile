@@ -6,7 +6,7 @@
 #    By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/07 17:40:18 by vonpr             #+#    #+#              #
-#    Updated: 2026/12/09 13:57:14 by vonpr            ###   ########.fr        #
+#    Updated: 2026/12/09 17:05:39 by vonpr            ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -14,9 +14,9 @@ NAME     = Serena
 CXX      = c++
 CXXFLAGS = -Wall -Wextra -Werror -std=c++98
 
-SRCS     = main.cpp ClapTrap.cpp ScavTrap.cpp
+SRCS     = main.cpp ClapTrap.cpp ScavTrap.cpp FragTrap.cpp
 OBJS     = $(SRCS:.cpp=.o)
-HEADERS  = ClapTrap.hpp ScavTrap.hpp
+HEADERS  = ClapTrap.hpp ScavTrap.hpp FragTrap.hpp
 
 all: $(NAME)
 

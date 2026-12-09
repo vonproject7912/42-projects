@@ -6,11 +6,11 @@
 #    By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/07 17:40:18 by vonpr             #+#    #+#              #
-#    Updated: 2026/12/09 17:05:39 by vonpr            ###   ########.fr        #
+#    Updated: 2026/12/09 17:11:55 by vonpr            ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
-NAME     = Serena
+NAME     = Honor
 CXX      = c++
 CXXFLAGS = -Wall -Wextra -Werror -std=c++98
 

@@ -6,12 +6,13 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 17:42:12 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/09 14:54:13 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/09 17:11:18 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ClapTrap.hpp"
 #include "ScavTrap.hpp"
+#include "FragTrap.hpp"
 
 int main()
 {
@@ -38,5 +39,25 @@ int main()
     of.attack("nobody");
     of.beRepaired(5);
     of.takeDamage(3);
+
+    std::cout << "\n" << "FragTrap:" << std::endl;
+    FragTrap Zuko("honnor");
+    Zuko.attack("Azula");
+    Zuko.takeDamage(70);
+    Zuko.beRepaired(40);
+    Zuko.highFivesGuys();
+
+    std::cout << "\n" << "FragTrap copy tests:" << std::endl;
+    FragTrap tea("shop");
+    FragTrap Iroh(tea);
+    FragTrap Jasmin("Tiger");
+    Jasmin = Iroh;
+
+    std::cout << "\n" << "FragTrap 0 hit points:" << std::endl;
+    Zuko.takeDamage(200);
+    Zuko.attack("nobody");
+    Zuko.beRepaired(5);
+    Zuko.takeDamage(3);
+    
     return (0);
 }

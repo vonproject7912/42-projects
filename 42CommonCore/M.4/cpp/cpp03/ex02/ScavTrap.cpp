@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 18:12:53 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/09 15:08:20 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/09 17:15:22 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@ ScavTrap::ScavTrap() : ClapTrap("nameless")
     _hitPoints = 100;
     _energyPoints = 50;
     _attackDamage = 20;
-    std::cout << "Scavtrap: " << _name << " has been constructed." << std::endl;
+    std::cout << "ScavTrap: " << _name << " has been constructed." << std::endl;
 }
 
 ScavTrap::ScavTrap(const std::string &name) : ClapTrap(name)
@@ -25,7 +25,7 @@ ScavTrap::ScavTrap(const std::string &name) : ClapTrap(name)
     _hitPoints = 100;
     _energyPoints = 50;
     _attackDamage = 20;
-    std::cout << "Scavtrap: " << _name << " has been constructed." << std::endl;
+    std::cout << "ScavTrap: " << _name << " has been constructed." << std::endl;
 }
 
 ScavTrap::ScavTrap(const ScavTrap &to_assign) : ClapTrap(to_assign)
@@ -44,7 +44,7 @@ ScavTrap &ScavTrap::operator=(const ScavTrap &to_assign)
 
 ScavTrap::~ScavTrap()
 {
-    std::cout << "Scavtrap " << _name << " destructor has been called." << std::endl;
+    std::cout << "ScavTrap " << _name << " destructor has been called." << std::endl;
 }
 
 void ScavTrap::attack(const std::string &target)

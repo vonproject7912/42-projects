@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 17:53:12 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/13 17:32:17 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/13 17:51:29 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,12 +14,12 @@
 
 Animal::Animal() : type("Nameless")
 {
-    std::cout << "Animal constructor had been created." << std::endl;
+    std::cout << "Animal constructor has been created." << std::endl;
 }
 
 Animal::Animal(const std::string &_name) : type(_name)
 {
-    std::cout << "Animal constructor had been created." << std::endl;
+    std::cout << "Animal constructor has been created." << std::endl;
 }
 
 Animal::Animal(const Animal &to_assign) : type(to_assign.type)
@@ -35,9 +35,9 @@ Animal &Animal::operator=(const Animal &to_assign)
     return(*this);
 }
 
-void Animal::makeSound() const
+Animal::~Animal()
 {
-    std::cout << "The animal makes a sound." << std::endl;
+    std::cout << "Animal destructor called." << std::endl;
 }
 
 std::string Animal::getType() const
@@ -45,7 +45,7 @@ std::string Animal::getType() const
     return(type);
 }
 
-Animal::~Animal()
+void Animal::makeSound() const
 {
-    std::cout << "Animal destructor called." << std::endl;
+    std::cout << "The animal makes a sound." << std::endl;
 }

@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 17:52:00 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/13 17:32:23 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/13 17:52:08 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,10 +31,10 @@ class Animal {
     // Destructor
         virtual ~Animal();
 
+    // Get type
+        std::string getType() const;
     // Generic sound
         virtual void makeSound() const;
-    // Give the type
-        std::string getType() const;
 };
 
 #endif

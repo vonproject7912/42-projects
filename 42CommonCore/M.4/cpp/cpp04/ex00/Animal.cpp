@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 17:53:12 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/13 17:51:29 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/13 17:57:16 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -40,12 +40,12 @@ Animal::~Animal()
     std::cout << "Animal destructor called." << std::endl;
 }
 
-std::string Animal::getType() const
-{
-    return(type);
-}
-
 void Animal::makeSound() const
 {
     std::cout << "The animal makes a sound." << std::endl;
+}
+
+std::string Animal::getType() const
+{
+    return(type);
 }

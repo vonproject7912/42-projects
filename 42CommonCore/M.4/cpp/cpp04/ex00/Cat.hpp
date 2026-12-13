@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 15:54:18 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/13 16:55:33 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/13 17:53:51 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,7 +26,7 @@ class Cat : public Animal {
     // Destructor
         virtual ~Cat();
 
-    // Generic sound
+    // Cat meows
         virtual void makeSound() const;
 };
 

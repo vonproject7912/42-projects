@@ -6,13 +6,13 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 18:31:09 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/13 18:35:14 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/13 19:30:49 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "WrongCat.hpp"
 
-WrongCat::WrongCat() : WrongAnimal("Cat")
+WrongCat::WrongCat() : WrongAnimal("Wrong cat")
 {
     std::cout << "Wrong cat constructor called." << std::endl;
 }

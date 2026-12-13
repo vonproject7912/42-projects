@@ -6,7 +6,7 @@
 #    By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/09 17:51:23 by vonpr             #+#    #+#              #
-#    Updated: 2026/12/09 17:51:41 by vonpr            ###   ########.fr        #
+#    Updated: 2026/12/13 19:32:24 by vonpr            ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -14,9 +14,9 @@ NAME     = Polymorphism
 CXX      = c++
 CXXFLAGS = -Wall -Wextra -Werror -std=c++98
 
-SRCS     = main.cpp ClapTrap.cpp ScavTrap.cpp FragTrap.cpp
+SRCS     = Animal.cpp Cat.cpp Dog.cpp WrongAnimal.cpp WrongCat.cpp main.cpp
 OBJS     = $(SRCS:.cpp=.o)
-HEADERS  = ClapTrap.hpp ScavTrap.hpp FragTrap.hpp
+HEADERS  = Animal.hpp Cat.hpp Dog.hpp WrongAnimal.hpp WrongCat.hpp
 
 all: $(NAME)
 

@@ -1,0 +1,33 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   Dog.hpp                                            :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/13 16:05:57 by vonpr             #+#    #+#             */
+/*   Updated: 2026/12/13 16:09:31 by vonpr            ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#ifndef DOG_HPP
+#define DOG_HPP
+
+#include "Animal.hpp"
+
+class Dog : public Animal {
+    public:
+    // Constructor
+        Dog();
+    // copy
+        Dog(Dog &to_assign);
+    // assign
+        Dog &operator=(Dog &to_assign);
+    // Destructor
+        virtual ~Dog();
+
+    // Dog sound
+        virtual void makeSound() const;
+};
+
+#endif

@@ -6,13 +6,15 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 16:08:07 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/13 16:10:28 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/13 16:52:19 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "Dog.hpp"
 
-Dog::Dog() : Animal("Dog") {
+Dog::Dog() : Animal("Dog") 
+{
+    std::cout << "Dog constructor called." << std::endl;
 }
 
 Dog::Dog(Dog &to_assign) : Animal::Animal(to_assign) {
@@ -30,5 +32,5 @@ Dog::~Dog()
 
 void Dog::makeSound() const
 {
-    std::cout << "Dog barks !" << std::endl;
+    std::cout << "Dog barks!" << std::endl;
 }

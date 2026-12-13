@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 15:55:32 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/13 16:50:07 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/13 17:30:53 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,12 +17,17 @@ Cat::Cat() : Animal("Cat")
     std::cout << "Cat constructor called." << std::endl;
 }
 
-Cat::Cat(Cat &to_assign) : Animal::Animal(to_assign) {
+Cat::Cat(const Cat &to_assign) : Animal(to_assign)
+{
+    std::cout << "Cat copy constructor called." << std::endl;
 }
 
-Cat &Cat::operator=(Cat &to_assign)
+Cat &Cat::operator=(const Cat &to_assign)
 {
-    Animal::operator=(to_assign);
+    std::cout << "Cat copy assignment operator called." << std::endl;
+    if (this != &to_assign)
+        Animal::operator=(to_assign);
+    return (*this);
 }
 
 Cat::~Cat()

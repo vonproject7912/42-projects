@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 16:05:57 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/13 16:09:31 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/13 16:55:54 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,9 +20,9 @@ class Dog : public Animal {
     // Constructor
         Dog();
     // copy
-        Dog(Dog &to_assign);
+        Dog(const Dog &to_assign);
     // assign
-        Dog &operator=(Dog &to_assign);
+        Dog &operator=(const Dog &to_assign);
     // Destructor
         virtual ~Dog();
 

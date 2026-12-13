@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 15:54:18 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/13 16:02:43 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/13 16:55:33 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,9 +20,9 @@ class Cat : public Animal {
     // Constructor
         Cat();
     // copy
-        Cat(Cat &to_assign);
+        Cat(const Cat &to_assign);
     // assign
-        Cat &operator=(Cat &to_assign);
+        Cat &operator=(const Cat &to_assign);
     // Destructor
         virtual ~Cat();
 

@@ -6,16 +6,19 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 16:05:57 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/13 16:55:54 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/14 22:20:27 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef DOG_HPP
 #define DOG_HPP
 
+#include "Brain.hpp"
 #include "Animal.hpp"
 
 class Dog : public Animal {
+    private:
+        Brain *Dog_brain;
     public:
     // Constructor
         Dog();

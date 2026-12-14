@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 15:55:32 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/13 17:30:53 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/14 22:38:32 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,24 +14,33 @@
 
 Cat::Cat() : Animal("Cat")
 {
+    Cat_brain = new Brain(); // allocate the cat's brain
     std::cout << "Cat constructor called." << std::endl;
 }
 
-Cat::Cat(const Cat &to_assign) : Animal(to_assign)
+Cat::Cat(const Cat &to_assign): Animal(to_assign)
 {
     std::cout << "Cat copy constructor called." << std::endl;
+    // We do a deep copy by creating a new brain and calling my copy constructor
+    Cat_brain = new Brain(*to_assign.Cat_brain); // which calls my operator
 }
 
 Cat &Cat::operator=(const Cat &to_assign)
 {
     std::cout << "Cat copy assignment operator called." << std::endl;
     if (this != &to_assign)
+    {
         Animal::operator=(to_assign);
+        // Cat owns a brain so we copy it's content (brain's operator)
+        *(this->Cat_brain) = *(to_assign.Cat_brain);
+        // dereferencing to access the brain itself
+    }
     return (*this);
 }
 
 Cat::~Cat()
 {
+    delete Cat_brain;
     std::cout << "Cat is destroyed." << std::endl;
 }
 

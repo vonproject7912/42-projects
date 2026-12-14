@@ -6,16 +6,19 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 15:54:18 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/13 17:53:51 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/14 15:53:03 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef CAT_HPP
 #define CAT_HPP
 
+#include "Brain.hpp"
 #include "Animal.hpp"
 
 class Cat : public Animal {
+    private:
+        Brain *Cat_brain;
     public:
     // Constructor
         Cat();

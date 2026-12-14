@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 17:53:37 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/13 19:41:39 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/14 18:49:15 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@
 int main()
 {
     std::cout << "Animals:" << std::endl;
-    const Animal *A0 = new Animal();
+    const Animal *A0 = new Animal("fox");
     const Animal *A1 = new Cat();
     const Animal *A2 = new Dog();
     std::cout << "Animal: " << A0->getType() << std::endl;
@@ -33,7 +33,7 @@ int main()
     delete A1;
     delete A2;
 
-    std::cout << "Wrong animals:" << std::endl;
+    std::cout << "\n" << "Wrong animals:" << std::endl;
     const WrongAnimal *W0 = new WrongAnimal();
     const WrongAnimal *W1 = new WrongCat();    
     std::cout << "Wrong animal: " << W0->getType() << std::endl;
@@ -44,8 +44,13 @@ int main()
     delete W1;
 
     std::cout << "\n" << "Copies: " << std::endl;
+    std::cout << "Step 0: ";
     Dog a;
+    std::cout << "Step 1: ";
     Dog b(a);
+    std::cout << "Step 2: ";
     b = a;
+
+    std::cout << "\n" << "Copie's destructors: " << std::endl;
     return (0);
 }

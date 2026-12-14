@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 16:08:07 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/14 23:48:34 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/15 00:46:58 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,8 +14,8 @@
 
 Dog::Dog() : Animal("Dog") 
 {
-    Dog_brain = new Brain();
     std::cout << "Dog constructor called." << std::endl;
+    Dog_brain = new Brain();
 }
 
 Dog::Dog(const Dog &to_assign) : Animal(to_assign)
@@ -37,8 +37,8 @@ Dog &Dog::operator=(const Dog &to_assign)
 
 Dog::~Dog()
 {
-    delete Dog_brain;
     std::cout << "Dog is destroyed." << std::endl;
+    delete Dog_brain;
 }
 
 void Dog::makeSound() const

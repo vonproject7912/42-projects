@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 14:29:28 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/14 15:44:07 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/15 00:37:31 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,7 +38,7 @@ Brain &Brain::operator=(const Brain &to_assign)
             i++;
         }
     }
-    return(*this);
+    return (*this);
 }
 
 Brain::~Brain()

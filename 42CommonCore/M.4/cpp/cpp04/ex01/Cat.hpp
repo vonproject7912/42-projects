@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 15:54:18 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/14 15:53:03 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/14 22:50:19 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,6 +31,8 @@ class Cat : public Animal {
 
     // Cat meows
         virtual void makeSound() const;
+    // Brain getter
+        Brain *getBrain();
 };
 
 #endif

@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 18:11:28 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/13 18:27:03 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/14 23:48:16 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,7 +32,7 @@ WrongAnimal &WrongAnimal::operator=(const WrongAnimal &to_assign)
     std::cout << "Wrong animal copy assignment operator called." << std::endl;
     if (this != &to_assign)
         this->type = to_assign.type;
-    return(*this);
+    return (*this);
 }
 
 WrongAnimal::~WrongAnimal()
@@ -47,5 +47,5 @@ void WrongAnimal::makeSound() const
 
 std::string WrongAnimal::getType() const
 {
-    return(type);
+    return (type);
 }

@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 16:05:57 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/14 22:20:27 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/14 22:47:10 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,6 +31,8 @@ class Dog : public Animal {
 
     // Dog sound
         virtual void makeSound() const;
+    // brain getter
+        Brain *getBrain();
 };
 
 #endif

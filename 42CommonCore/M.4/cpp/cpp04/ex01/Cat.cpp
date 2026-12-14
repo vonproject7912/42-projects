@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 15:55:32 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/14 22:38:32 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/15 00:37:20 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -47,4 +47,9 @@ Cat::~Cat()
 void Cat::makeSound() const
 {
     std::cout << "Cat meows!" << std::endl;
+}
+
+Brain *Cat::getBrain()
+{
+    return (Cat_brain);
 }

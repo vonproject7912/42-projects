@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 16:08:07 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/14 22:25:07 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/14 23:48:34 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -44,4 +44,9 @@ Dog::~Dog()
 void Dog::makeSound() const
 {
     std::cout << "Dog barks!" << std::endl;
+}
+
+Brain *Dog::getBrain()
+{
+    return (Dog_brain);
 }

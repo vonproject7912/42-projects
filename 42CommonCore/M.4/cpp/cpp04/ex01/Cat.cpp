@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 15:55:32 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/15 08:45:37 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/15 09:08:51 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,7 +31,7 @@ Cat &Cat::operator=(const Cat &to_assign)
     if (this != &to_assign)
     {
         Animal::operator=(to_assign);
-        // Cat owns a brain so we copy it's content (brain's operator)
+        // Cat owns a brain so we copy it's content
         *(this->Cat_brain) = *(to_assign.Cat_brain);
         // dereferencing to access the brain itself
     }

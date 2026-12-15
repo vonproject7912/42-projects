@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 16:08:07 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/15 09:02:12 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/15 09:05:53 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,8 +29,8 @@ Dog &Dog::operator=(const Dog &to_assign)
     std::cout << "Dog copy assignment operator called." << std::endl;
     if (this != &to_assign)
     {
-        Animal::operator=(to_assign);
         *(this->Dog_brain) = *(to_assign.Dog_brain);
+        Animal::operator=(to_assign);
     }
     return (*this);
 }

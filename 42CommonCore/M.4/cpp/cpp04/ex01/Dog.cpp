@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 16:08:07 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/15 00:46:58 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/15 09:02:12 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -37,8 +37,8 @@ Dog &Dog::operator=(const Dog &to_assign)
 
 Dog::~Dog()
 {
-    std::cout << "Dog is destroyed." << std::endl;
     delete Dog_brain;
+    std::cout << "Dog is destroyed." << std::endl;
 }
 
 void Dog::makeSound() const

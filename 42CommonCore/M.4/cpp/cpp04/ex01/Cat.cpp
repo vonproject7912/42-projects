@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 15:55:32 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/15 00:48:08 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/15 08:45:37 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -40,8 +40,8 @@ Cat &Cat::operator=(const Cat &to_assign)
 
 Cat::~Cat()
 {
-    std::cout << "Cat is destroyed." << std::endl;
     delete Cat_brain;
+    std::cout << "Cat is destroyed." << std::endl;
 }
 
 void Cat::makeSound() const

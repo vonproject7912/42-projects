@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 17:53:12 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/15 00:37:42 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/15 09:16:45 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,11 +38,6 @@ Animal &Animal::operator=(const Animal &to_assign)
 Animal::~Animal()
 {
     std::cout << "Animal destructor called." << std::endl;
-}
-
-void Animal::makeSound() const
-{
-    std::cout << "The animal makes a sound." << std::endl;
 }
 
 std::string Animal::getType() const

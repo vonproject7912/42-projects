@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 17:53:37 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/15 09:04:00 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/15 09:26:23 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,21 +19,35 @@
 
 int main()
 {
-    std::cout << "Animals tests:" << std::endl;
-    const Animal *A0 = new Animal("fox");
-    const Animal *A1 = new Cat();
-    const Animal *A2 = new Dog();
-    std::cout << "\n";
-    std::cout << "Animal: " << A0->getType() << std::endl;
-    std::cout << "Cat: " << A1->getType() << std::endl;
-    std::cout << "Dog: " << A2->getType() << std::endl;
-    A0->makeSound();
-    A1->makeSound();
-    A2->makeSound();
-    std::cout << "\n" << "Destructors:" << std::endl;
-    delete A0;
-    delete A1;
-    delete A2;
+    // Removed since we have a pure virtual function that prevents us
+    // from creating an object of of a class that is only 
+    // meant to serve as a base for other classes.
+    
+    // Concepts:
+    // Virtual function -- A function that can be overridden by derived classes
+    // Pure virtual function -- A function that must be implemented by concrete derived classes
+    // Abstract class -- A class that cannot be instantiated directly / created from a class
+    // Concrete class -- A class that can be instantiated / create an object from a class.
+    
+    // Abstract tests:
+    // Animal a;
+    // gives:  error: cannot declare variable ‘a’ to be of abstract type ‘Animal’
+    
+    // std::cout << "Animals tests:" << std::endl;
+    // const Animal *A0 = new Animal("fox");
+    // const Animal *A1 = new Cat();
+    // const Animal *A2 = new Dog();
+    // std::cout << "\n";
+    // std::cout << "Animal: " << A0->getType() << std::endl;
+    // std::cout << "Cat: " << A1->getType() << std::endl;
+    // std::cout << "Dog: " << A2->getType() << std::endl;
+    // A0->makeSound();
+    // A1->makeSound();
+    // A2->makeSound();
+    // std::cout << "\n" << "Destructors:" << std::endl;
+    // delete A0;
+    // delete A1;
+    // delete A2;
     
     std::cout << "\n" << "Deep copy constructor tests:" << std::endl;
     Dog *VON = new Dog();
@@ -53,29 +67,13 @@ int main()
     std::cout << "Not a shallow copy:" << std::endl;
     std::cout << "Dog 1: " << VON->getBrain()->getIdea(0) << std::endl;
     std::cout << "Dog 2: " << Yume->getBrain()->getIdea(0) << std::endl;
-    std::cout << "\n" << "Copie's destructors: " << std::endl;
-    delete Yume;
-    delete VON;
-
-    // std::cout << "\n" << "Same but for cats tests:" << std::endl;
-    // Cat *Akki = new Cat();
-    // Akki->getBrain()->setIdea(0, "I want fish!");
-    // Cat *Nara = new Cat(*Akki);
-    // Nara->getBrain()->setIdea(0, "I want milk!");
-    // std::cout << "Akki: " << Akki->getBrain()->getIdea(0) << std::endl;
-    // std::cout << "Nara: " << Nara->getBrain()->getIdea(0) << std::endl;
-    // delete Nara;
-    // delete Akki;
+    std::cout << "\n" << "Animals sound making:" << std::endl;
+    VON->makeSound();
+    Yume->makeSound();
     
-    // std::cout << "\n" << "Wrong animals:" << std::endl;
-    // const WrongAnimal *W0 = new WrongAnimal();
-    // const WrongAnimal *W1 = new WrongCat();    
-    // std::cout << "Wrong animal: " << W0->getType() << std::endl;
-    // std::cout << "Wrong cat: " << W1->getType() << std::endl;
-    // W0->makeSound();
-    // W1->makeSound();
-    // delete W0;
-    // delete W1;
+    std::cout << "\n" << "Copie's destructors: " << std::endl;
+    delete VON;
+    delete Yume;
     
     std::cout << "\n" << "Array of animals:" << std::endl;
     Animal *Home[4];

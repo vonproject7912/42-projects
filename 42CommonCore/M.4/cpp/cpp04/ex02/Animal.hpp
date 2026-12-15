@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 17:52:00 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/13 17:52:08 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/15 09:16:03 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,7 +34,8 @@ class Animal {
     // Get type
         std::string getType() const;
     // Generic sound
-        virtual void makeSound() const;
+        virtual void makeSound() const = 0; // Made into a pure virtual
+        //  function by adding = 0 at the end of the declaration:
 };
 
 #endif

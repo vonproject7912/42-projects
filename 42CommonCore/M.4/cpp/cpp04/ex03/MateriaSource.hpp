@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 19:05:16 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/15 19:05:48 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/15 19:08:22 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@
 #include <string>
 #include <iostream>
 
-// Concrete Ice Materia
+// Actual factory implementation
 class MateriaSource {
     
 };

@@ -6,12 +6,12 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 19:04:13 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/15 19:04:55 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/15 19:08:48 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#ifndef IMATERIALSHOURCE_HPP
-#define IMATERIALSHOURCE_HPP
+#ifndef IMATERIASOURCE_HPP
+#define IMATERIASOURCE_HPP
 
 #include <string>
 #include <iostream>

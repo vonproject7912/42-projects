@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 17:53:12 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/13 17:57:16 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/15 09:10:25 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,7 +32,7 @@ Animal &Animal::operator=(const Animal &to_assign)
     std::cout << "Animal copy assignment operator called." << std::endl;
     if (this != &to_assign)
         this->type = to_assign.type;
-    return(*this);
+    return (*this);
 }
 
 Animal::~Animal()

@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 19:11:09 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/16 17:51:44 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/16 18:31:27 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -39,6 +39,7 @@ std::string const &AMateria::getType() const
     return (_type);
 }
 
+// calls a inherited class's get name here
 void AMateria::use(ICharacter &target)
 {
     std::cout << target.getName() << " has gotten hit." << std::endl;

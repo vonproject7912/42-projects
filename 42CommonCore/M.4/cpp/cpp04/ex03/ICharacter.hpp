@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 19:02:19 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/16 20:07:03 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/16 20:12:39 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@
 
 class AMateria;
 
-// Interface for characters
+// Interface for characters:
 // Only declares pure virtual functions
 class ICharacter {
     public:
@@ -25,7 +25,7 @@ class ICharacter {
         virtual std::string const &getName() const = 0;
         // equips the character with a material
         virtual void equip(AMateria *m) = 0;
-        // same thing
+        // same thing but unequip
         virtual void unequip(int idx) = 0;
         virtual void use(int idx, ICharacter &target) = 0;
 };

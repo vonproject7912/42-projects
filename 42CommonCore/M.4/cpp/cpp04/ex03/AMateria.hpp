@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 18:43:32 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/16 15:47:12 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/16 17:27:29 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,12 +15,13 @@
 
 #include <string>
 #include <iostream>
-#include <ICharacter.hpp>
+
+class ICharacter;
 
 // Abstract parent class for magical objects
 class AMateria {
     protected:
-        std::string type;
+        std::string _type;
     public:
     // OCF functions
         AMateria(const std::string &type);

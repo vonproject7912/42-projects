@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 19:11:09 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/16 18:59:59 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/16 20:10:56 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,6 +26,7 @@ AMateria::AMateria(const AMateria &to_assign) : _type(to_assign._type)
 AMateria &AMateria::operator=(const AMateria &to_assign)
 {
     std::cout << "AMateria operator assignment called" << std::endl;
+    (void)to_assign;
     return (*this);
 }
 
@@ -39,7 +40,6 @@ std::string const &AMateria::getType() const
     return (_type);
 }
 
-// calls a inherited class's get name here
 void AMateria::use(ICharacter &target)
 {
     std::cout << target.getName() << " has gotten hit." << std::endl;

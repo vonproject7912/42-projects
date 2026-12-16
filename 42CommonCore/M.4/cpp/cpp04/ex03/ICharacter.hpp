@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 19:02:19 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/15 19:02:58 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/16 20:07:03 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,11 +14,20 @@
 #define ICHARACTER_HPP
 
 #include <string>
-#include <iostream>
+
+class AMateria;
 
 // Interface for characters
+// Only declares pure virtual functions
 class ICharacter {
-    
+    public:
+        virtual ~ICharacter() {} // like in the subject
+        virtual std::string const &getName() const = 0;
+        // equips the character with a material
+        virtual void equip(AMateria *m) = 0;
+        // same thing
+        virtual void unequip(int idx) = 0;
+        virtual void use(int idx, ICharacter &target) = 0;
 };
 
 #endif

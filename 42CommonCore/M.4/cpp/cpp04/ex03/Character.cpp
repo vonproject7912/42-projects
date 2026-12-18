@@ -6,24 +6,24 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 19:12:01 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/18 12:30:48 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/18 15:26:03 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "Character.hpp"
 
-Character::Character() : count(0), _materials(), _name("Default character"), _inventory()
+Character::Character() : count(0), _name("Default character"), _inventory(), _materials()
 {
     std::cout << "Default character constructor called." << std::endl;
 }
 
-Character::Character(const std::string &name) : count(0), _materials(), _name(name), _inventory()
+Character::Character(const std::string &name) : count(0), _name(name), _inventory(), _materials()
 {
     std::cout << "Character constructor called." << std::endl;
 }
 
 // ICharacter(to_assign) -> bc it would call constructor if not called here
-Character::Character(const Character &to_assign) : ICharacter(to_assign), count(0), _materials(), _name(to_assign._name), _inventory() 
+Character::Character(const Character &to_assign) : ICharacter(to_assign), count(0), _name(to_assign._name), _inventory(), _materials()
 {
     int i;
 

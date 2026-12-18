@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 19:12:32 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/18 15:20:23 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/18 15:29:21 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 MateriaSource::MateriaSource() : IMateriaSource(), Materials()
 {
-    std::cout << "Material source constructor called." << std::endl;
+    std::cout << "MaterialSource constructor called." << std::endl;
 }
 
 MateriaSource::MateriaSource(const MateriaSource &to_assign) : IMateriaSource(to_assign), Materials()
@@ -28,7 +28,7 @@ MateriaSource::MateriaSource(const MateriaSource &to_assign) : IMateriaSource(to
             this->Materials[i] = to_assign.Materials[i]->clone();
         i++;
     }
-    std::cout << "Material source copy constructor called." << std::endl;
+    std::cout << "MaterialSource copy constructor called." << std::endl;
 }
 
 MateriaSource &MateriaSource::operator=(const MateriaSource &to_assign)
@@ -55,7 +55,7 @@ MateriaSource &MateriaSource::operator=(const MateriaSource &to_assign)
             i++;
         }
     }
-    std::cout << "Material opererator assignment called." << std::endl;
+    std::cout << "MaterialSource opererator assignment called." << std::endl;
     return (*this);
 }
 

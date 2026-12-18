@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 19:12:49 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/18 15:36:40 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/18 15:40:21 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -43,9 +43,12 @@ int main()
     me->use(0, *bob);
     me->use(1, *bob);
     
-    std::cout << "\n" << "Destructor calls:" << std::endl;
+    std::cout << "\n" << "Destructor calls: ------" << std::endl;
+    std::cout << "\n" << "A character:" << std::endl;
     delete bob;
+    std::cout << "\n" << "A second character + his stuff:" << std::endl;
     delete me;
+    std::cout << "\n" << "Source of materials:" << std::endl;
     delete src;
     return 0;
 }

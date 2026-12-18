@@ -6,7 +6,7 @@
 /*   By: vonpr <vonpr@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 19:05:16 by vonpr             #+#    #+#             */
-/*   Updated: 2026/12/18 12:52:35 by vonpr            ###   ########.fr       */
+/*   Updated: 2026/12/18 15:03:19 by vonpr            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,8 +27,8 @@ class MateriaSource : public IMateriaSource {
         MateriaSource &operator=(const MateriaSource &to_assign);
         ~MateriaSource();
         
-        void learnMateria(AMateria*);
-        AMateria* createMateria(std::string const & type);
+        void learnMateria(AMateria *m);
+        AMateria* createMateria(std::string const &type);
 };
 
 #endif
